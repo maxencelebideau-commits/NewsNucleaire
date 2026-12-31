@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NewsNucléaire</title>
+<meta name="description" content="L'actualité du nucléaire en France et dans le monde, et les bases pour la comprendre.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#0a2a33">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NewsNucléaire">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icone-192.png">
+<link rel="apple-touch-icon" href="icons/icone-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="barre">
+  <button id="ouvrir-menu" class="bouton-menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <a class="marque" href="#news">News<b>Nucléaire</b></a>
+</header>
+
+<div id="voile" class="voile" hidden></div>
+<nav id="menu" class="menu" aria-label="Menu principal" inert>
+  <div class="menu-tete">
+    <span class="marque">News<b>Nucléaire</b></span>
+    <button id="fermer-menu" class="bouton-menu" aria-label="Fermer le menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+  </div>
+  <a class="menu-lien" data-page="news" href="#news">News<small>L'actualité du jour, France et monde</small></a>
+  <a class="menu-lien" data-page="cours" href="#cours">Apprentissage<small>Les bases, avec des schémas</small></a>
+  <a class="menu-lien" data-page="glossaire" href="#glossaire">Glossaire<small>Les sigles et mots techniques</small></a>
+  <p id="maj" class="menu-pied"></p>
+</nav>
+
+<main id="page" tabindex="-1"><p class="vide">Chargement…</p></main>
+<noscript>Cette application a besoin de JavaScript.</noscript>
+<script src="cours.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+/* Bleu = eau froide, orange = eau chaude : le code couleur des schémas sert à toute l'appli. */
+:root {
+  color-scheme: light dark;
+  --fond: #eef3f4; --carte: #ffffff; --encre: #0c2229; --doux: #506870; --trait: #d3dfe2;
+  --bleu: #00709c; --bleu-pale: #d8ebf3; --chaud: #c8431a; --chaud-pale: #fbe3d9;
+  --vert: #2f7d4f; --barre: #0a2a33; --sur-bleu: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #071a20; --carte: #0e272f; --encre: #e6eff1; --doux: #9ab2b9; --trait: #1f3e48;
+    --bleu: #5cc3ec; --bleu-pale: #12394a; --chaud: #ff8a5e; --chaud-pale: #47251a;
+    --vert: #74c795; --barre: #051317; --sur-bleu: #06202a;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--fond); color: var(--encre); font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--bleu); }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--bleu); outline-offset: 2px; }
+main { max-width: 44rem; margin: 0 auto; padding: 1.25rem 1rem calc(3rem + env(safe-area-inset-bottom)); }
+main:focus { outline: none; }
+h1 { font-size: 1.75rem; line-height: 1.15; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+h2 { font-size: 1.2rem; line-height: 1.25; margin: 2rem 0 .5rem; text-wrap: balance; }
+
+/* Barre et menu */
+.barre { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: .25rem; background: var(--barre); color: #fff;
+  padding: env(safe-area-inset-top) .5rem 0; min-height: calc(3.5rem + env(safe-area-inset-top)); }
+.bouton-menu { width: 3rem; height: 3rem; padding: .75rem; border: 0; background: none; color: #fff; }
+.bouton-menu svg { display: block; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.barre :focus-visible, .menu :focus-visible { outline-color: #5cc3ec; outline-offset: -3px; }
+.marque { color: #fff; text-decoration: none; font-size: 1.2rem; letter-spacing: -.01em; }
+.marque b { color: #5cc3ec; }
+.voile { position: fixed; inset: 0; z-index: 9; background: rgb(0 0 0 / .5); }
+.menu { position: fixed; inset: 0 auto 0 0; z-index: 10; width: min(19rem, 86vw); background: var(--barre); color: #fff; overflow-y: auto;
+  transform: translateX(-100%); visibility: hidden; transition: transform .2s ease, visibility .2s; display: flex; flex-direction: column;
+  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); }
+.menu.ouvert { transform: none; visibility: visible; }
+.menu-tete { display: flex; justify-content: space-between; align-items: center; padding: .25rem .5rem .25rem 1.25rem; margin-bottom: .75rem; }
+.menu-lien { display: block; padding: .8rem 1.25rem; color: #fff; text-decoration: none; font-size: 1.15rem; font-weight: 600; }
+.menu-lien small { display: block; font-size: .875rem; font-weight: 400; color: #a9c1c8; }
+.menu-lien[aria-current] { background: #15414e; }
+.menu-pied { margin: auto 1.25rem 1.25rem; padding-top: 2rem; font-size: .8125rem; color: #a9c1c8; }
+
+/* News */
+.resume { margin: .35rem 0 1.1rem; color: var(--doux); }
+.resume b { color: var(--chaud); }
+.choix { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--carte); border: 1px solid var(--trait); border-radius: .75rem; padding: .25rem; }
+.choix button { min-height: 2.75rem; border: 0; border-radius: .55rem; background: none; font-weight: 600; }
+.choix button[aria-pressed=true] { background: var(--bleu); color: var(--sur-bleu); }
+.option { display: flex; align-items: center; gap: .6rem; min-height: 2.75rem; margin-top: .4rem; color: var(--doux); font-size: .9375rem; }
+.option input { width: 1.2rem; height: 1.2rem; accent-color: var(--bleu); }
+.jour { font-size: 1rem; margin: 1.5rem 0 .5rem; }
+.jour::first-letter { text-transform: uppercase; }
+.liste { list-style: none; margin: 0; padding: 0; background: var(--carte); border: 1px solid var(--trait); border-radius: .75rem; overflow: hidden; }
+.article { padding: .95rem 1rem; }
+.article + .article { border-top: 1px solid var(--trait); }
+.article-info { display: flex; flex-wrap: wrap; gap: 0 .6rem; font-size: .8125rem; color: var(--doux); margin: 0 0 .2rem; }
+.article-info .nouveau { color: var(--chaud); font-weight: 700; }
+.article h3 { margin: 0; font-size: 1.075rem; line-height: 1.32; overflow-wrap: anywhere; }
+.article h3 a { color: inherit; text-decoration: none; }
+.article h3 a:hover { text-decoration: underline; }
+.article.lu h3 { font-weight: 500; color: var(--doux); }
+.article p.extrait { margin: .35rem 0 0; font-size: .9375rem; line-height: 1.45; color: var(--doux); }
+.liens { display: flex; flex-wrap: wrap; gap: 0 1.1rem; font-size: .875rem; }
+.liens a { padding: .55rem 0 .25rem; }
+.plus { display: block; width: 100%; min-height: 3rem; margin-top: 1rem; background: none; border: 1px solid var(--bleu); color: var(--bleu); border-radius: .75rem; font-weight: 600; }
+.vide { padding: 2rem 1rem; text-align: center; color: var(--doux); }
+.alerte { background: var(--chaud-pale); border-radius: .6rem; padding: .7rem .9rem; font-size: .9375rem; }
+
+/* Apprentissage */
+.sommaire { list-style: none; margin: .6rem 0 0; padding: 0; background: var(--carte); border: 1px solid var(--trait); border-radius: .75rem; overflow: hidden; }
+.sommaire li + li { border-top: 1px solid var(--trait); }
+.sommaire a { display: block; padding: .85rem 1rem; color: inherit; text-decoration: none; }
+.sommaire b { display: block; line-height: 1.3; }
+.sommaire span { color: var(--doux); font-size: .9375rem; }
+.sommaire .fait b::after { content: " ✓ lu"; color: var(--vert); font-size: .8125rem; white-space: nowrap; }
+.retour { display: inline-block; padding: .4rem 0 .8rem; font-size: .9375rem; }
+.lecon .chapo { font-size: 1.1rem; line-height: 1.45; color: var(--doux); margin: .6rem 0 1.25rem; }
+.lecon li { margin: .35rem 0; }
+.lecon ul, .lecon ol { padding-left: 1.25rem; }
+.lecon figure { margin: 1.25rem 0; background: var(--carte); border: 1px solid var(--trait); border-radius: .75rem; padding: .75rem; }
+.lecon figure svg { display: block; width: 100%; max-width: 30rem; margin: 0 auto; height: auto; }
+figcaption { margin-top: .6rem; font-size: .875rem; line-height: 1.45; color: var(--doux); }
+.actu { background: var(--bleu-pale); border-radius: .75rem; padding: .9rem 1rem; margin: 1.5rem 0; }
+.actu h2 { margin: 0 0 .3rem; font-size: 1rem; }
+.actu p { margin: 0; }
+.actu p + p { margin-top: .5rem; }
+.tableau { overflow-x: auto; margin: 1rem 0; }
+table { border-collapse: collapse; width: 100%; font-size: .9375rem; line-height: 1.4; }
+th, td { text-align: left; vertical-align: top; padding: .55rem .6rem .55rem 0; border-bottom: 1px solid var(--trait); }
+th { font-weight: 650; }
+.barres { display: grid; gap: .7rem; margin: 0; padding: 0; list-style: none; font-size: .9375rem; }
+.lecon .barres { padding: 0; }
+.lecon .barres li { margin: 0; }
+.barres div { display: flex; justify-content: space-between; gap: 1rem; }
+.barres i { display: block; height: .6rem; min-width: 3px; margin-top: .25rem; border-radius: 0 .3rem .3rem 0; background: var(--bleu); }
+.barres i.c { background: var(--chaud); }
+.suite { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--trait); }
+.suite a { padding: .5rem 0; }
+.suite a:last-child { text-align: right; margin-left: auto; }
+.recherche { width: 100%; min-height: 3rem; margin: 1rem 0; padding: 0 1rem; font: inherit; color: inherit; background: var(--carte); border: 1px solid var(--doux); border-radius: .75rem; }
+.glossaire { margin: 0; }
+.glossaire dt { font-weight: 700; margin-top: 1rem; }
+.glossaire dd { margin: .1rem 0 0; color: var(--doux); }
+
+/* Schémas */
+svg text { fill: var(--encre); font: 600 12px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+svg .p { font-weight: 400; font-size: 11px; fill: var(--doux); }
+svg .m { text-anchor: middle; }
+svg .e { text-anchor: end; }
+svg .tc { fill: var(--chaud); }
+svg .tb { fill: var(--bleu); }
+svg .l { fill: none; stroke: var(--encre); stroke-width: 1.6; }
+svg .lc { fill: none; stroke: var(--chaud); stroke-width: 4; stroke-linejoin: round; }
+svg .lb { fill: none; stroke: var(--bleu); stroke-width: 4; stroke-linejoin: round; }
+svg .lv { fill: none; stroke: var(--vert); stroke-width: 4; stroke-linejoin: round; }
+svg .fc { fill: var(--chaud); } svg .fb { fill: var(--bleu); } svg .fv { fill: var(--vert); }
+svg .pc { fill: var(--chaud-pale); stroke: var(--chaud); stroke-width: 1.6; }
+svg .pb { fill: var(--bleu-pale); stroke: var(--bleu); stroke-width: 1.6; }
+svg .g { fill: var(--fond); stroke: var(--doux); stroke-width: 1.6; }
+svg .t { stroke-dasharray: 5 4; }
+@media (prefers-reduced-motion: reduce) { .menu { transition: none; } }

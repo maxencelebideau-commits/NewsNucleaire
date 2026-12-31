@@ -1,0 +1,52 @@
+name: Mettre à jour les news et publier
+
+on:
+  schedule: # heures UTC : environ 6 h, 12 h et 18 h en France (hiver)
+    - cron: "17 5 * * *"
+    - cron: "17 11 * * *"
+    - cron: "17 17 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Collecter les actualités
+        run: python3 scripts/collecte.py
+      - name: Enregistrer les nouveaux articles
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Mise à jour des news"
+          git pull --rebase origin main
+          git push
+      - name: Préparer le site
+        run: |
+          mkdir _site
+          cp -r index.html style.css app.js cours.js sw.js manifest.webmanifest data icons _site/
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploiement
+        uses: actions/deploy-pages@v5
