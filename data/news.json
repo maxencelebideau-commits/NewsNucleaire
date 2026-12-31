@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T18:47:47+00:00",
+ "maj": "2026-12-31T22:39:34+00:00",
  "articles": [
   {
    "id": "ccd3151a1014",
@@ -72,6 +72,34 @@
    "ajout": "2026-12-31T10:34:03+00:00"
   },
   {
+   "id": "3ee8b9a93f91",
+   "titre": "Orano: le Nucléaire est un Atout pour les Français",
+   "extrait": "",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTGg5alFjVERZSG1nRTJRR2NFb0VlRlhTb1oyV0dIQ0IxY2pBUTVaWDR1WHBwSGRYSWZFUjVFdGFGQXJwZ2l6LWZBXzAzYy02N0FIMlBGZnk2ci1oSk9OSHRlRHVZckpHWE00RGZXMy1XS3Y2MURtdmJSWkZfVVA1aQ?oc=5",
+   "source": "Energynews.pro",
+   "langue": "fr",
+   "date": "2026-12-31T03:59:07+00:00",
+   "regions": [
+    "france"
+   ],
+   "theme": "Combustible",
+   "ajout": "2026-12-31T22:39:34+00:00"
+  },
+  {
+   "id": "b213fe825467",
+   "titre": "Les SMR, l’Avenir du Nucléaire ?",
+   "extrait": "",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpWGNDRUVsdVM0dENjNlFGbE5yQWg1SElSTi1XQm11SWtCc09EZXJhQnp6NklId1E5cmRiTlBXdkpZUFNRQWszb3JpMUpQbzFlQjVjVW9pZzhvSUlfUjFvOGVYUk4?oc=5",
+   "source": "Energynews.pro",
+   "langue": "fr",
+   "date": "2026-12-31T00:21:03+00:00",
+   "regions": [
+    "france"
+   ],
+   "theme": "Petits réacteurs",
+   "ajout": "2026-12-31T22:39:34+00:00"
+  },
+  {
    "id": "72dd76969d0f",
    "titre": "EDF : les prévisions de production nucléaire 2027-2029",
    "extrait": "",
@@ -112,6 +140,20 @@
    ],
    "theme": "Filière et politique",
    "ajout": "2026-12-31T10:34:03+00:00"
+  },
+  {
+   "id": "eafdc353dbc5",
+   "titre": "Partenariat Stratégique dans le Nucléaire pour l’Énergie Canadienne",
+   "extrait": "",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUDY0ZjR1bEVlajdyNG1BX3N4ZU1na0NGMW55bFp3bXZmeUJmRjNjQ3J5WFlNSy14OE5tX3RlMktMRlZXTUFKNXhwaFFaSDRnMHFaVzhGLUxZSzlDZktjQ29KYWREOXJiMW9YOGZuZDVxUDdRdVJVUGRzMUdkeUpKcVJ3X0NQUVZMdnphNHNtRkQ1clZ4MXhN?oc=5",
+   "source": "Energynews.pro",
+   "langue": "fr",
+   "date": "2026-12-30T19:22:15+00:00",
+   "regions": [
+    "monde"
+   ],
+   "theme": "Filière et politique",
+   "ajout": "2026-12-31T22:39:34+00:00"
   },
   {
    "id": "44462951c730",
