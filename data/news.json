@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T11:00:02+00:00",
+ "maj": "2026-12-31T18:47:47+00:00",
  "articles": [
   {
    "id": "ccd3151a1014",
@@ -8,7 +8,7 @@
    "lien": "https://www.world-nuclear-news.org/articles/in-quotes-what-to-watch-out-for-in-2027",
    "source": "World Nuclear News",
    "langue": "en",
-   "date": "2026-12-31T11:00:02+00:00",
+   "date": "2026-12-31T15:03:03+00:00",
    "regions": [
     "monde"
    ],
@@ -301,7 +301,7 @@
    "titre": "NovaFusionX obtient le premier plasma de son réacteur à fusion Nova-1",
    "extrait": "",
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFdEc1FZQjZydHNWYzlDc3cwY09RWUxpQTlENnBMNjJhenJhaGRtQXBRSThLem1Ha0VQUEw0NUdDOGNDUW1GTmdBMFVYZUMyVmhjaGsxRG5zY1g2MlowdVp4UzdjSElfYjZpOEI4a0VFcDFoN3Vxa0ZMcFNSU3dXeE5BQ3RnLWo1NmhiR1NyVC01NzZSZnZtcUxvQQ?oc=5",
-   "source": "Energynews.pro",
+   "source": "energynews.pro",
    "langue": "fr",
    "date": "2026-12-29T17:26:26+00:00",
    "regions": [
@@ -2640,20 +2640,6 @@
     "france"
    ],
    "theme": "Sûreté",
-   "ajout": "2026-12-31T10:34:03+00:00"
-  },
-  {
-   "id": "55c4a95e9fd4",
-   "titre": "Atteindre la neutralité carbone sans nouveaux réacteurs nucléaires, un objectif tenable selon l’association négaWatt",
-   "extrait": "L’association s’appuie toujours sur la sobriété, l’efficacité et les renouvelables pour dessiner une trajectoire permettant de se passer du pétrole et du gaz tout en répondant aux enjeux de justice sociale et de qualité…",
-   "lien": "https://www.lemonde.fr/planete/article/2026/12/01/atteindre-la-neutralite-carbone-sans-nouveaux-reacteurs-nucleaires-un-objectif-tenable-selon-l-association-negawatt_6817253_3244.html",
-   "source": "Le Monde",
-   "langue": "fr",
-   "date": "2026-12-01T16:57:19+00:00",
-   "regions": [
-    "france"
-   ],
-   "theme": "Nouveaux réacteurs",
    "ajout": "2026-12-31T10:34:03+00:00"
   }
  ]
