@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T10:34:03+00:00",
+ "maj": "2026-12-31T11:00:02+00:00",
  "articles": [
   {
    "id": "ccd3151a1014",
@@ -8,7 +8,7 @@
    "lien": "https://www.world-nuclear-news.org/articles/in-quotes-what-to-watch-out-for-in-2027",
    "source": "World Nuclear News",
    "langue": "en",
-   "date": "2026-12-31T10:34:03+00:00",
+   "date": "2026-12-31T11:00:02+00:00",
    "regions": [
     "monde"
    ],
@@ -646,6 +646,20 @@
    ],
    "theme": "Petits réacteurs",
    "ajout": "2026-12-31T10:34:03+00:00"
+  },
+  {
+   "id": "7b03982c26b7",
+   "titre": "EPR Flamanville: feu vert de l’ASN pour reporter le remplacement du couvercle défectueux",
+   "extrait": "",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmh3RlFMLVljYTFOU3ZLNFNWUzRkckpYQzJCWHRTQjNEQnM4RmliNUxmeVhCMDJUbldnTURUSHpHWkJKZWE4VVFFRDllMm9TajFPc0pzYmJNZmZ6cnJ5U1dpYWR1OU1lT1BvY0VFRUhFOV9yYktsb01uOTNvWDVCMDJfTnR5c0dobmhVcGlsU2dSMkZVdnJDajN4Zk9pQnlpb09TbFJ1aV9nOE94UXFyLTVn?oc=5",
+   "source": "Energynews.pro",
+   "langue": "fr",
+   "date": "2026-12-25T10:35:08+00:00",
+   "regions": [
+    "france"
+   ],
+   "theme": "Nouveaux réacteurs",
+   "ajout": "2026-12-31T11:00:02+00:00"
   },
   {
    "id": "7940c2b5836c",
