@@ -1,6 +1,20 @@
 {
- "maj": "2026-12-31T22:39:34+00:00",
+ "maj": "2027-01-01T13:44:59+00:00",
  "articles": [
+  {
+   "id": "e5449dfb9c56",
+   "titre": "Cruas : le réacteur n° 4 a repris après cinq mois d'arrêt",
+   "extrait": "",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLWxrYmw3ZmE5dWE5U2pmazA1TnlMMU0yU2hSUnVpZlFLSW1vOEpSRUFuNnpNdnZmamVvdjFUQ25qbDJiSldxZm15X0lRRVo4SUVaWGUwM3hoTUxUSGxFX25IRnNlSWs5VnhXRThnMDFaWmJlYm1vWTVhRjR1WVhuaUpZaEZqRHVob200N2RkR1FiejFnN0MtNVdpRnVmbXl0Z0dGMDNBTGZQSndWbVE?oc=5",
+   "source": "Presse Agence",
+   "langue": "fr",
+   "date": "2027-01-01T10:00:00+00:00",
+   "regions": [
+    "france"
+   ],
+   "theme": "Filière et politique",
+   "ajout": "2026-12-31T10:34:03+00:00"
+  },
   {
    "id": "ccd3151a1014",
    "titre": "In quotes: What to watch out for in 2027",
@@ -30,20 +44,6 @@
    "ajout": "2026-12-31T10:34:03+00:00"
   },
   {
-   "id": "e5449dfb9c56",
-   "titre": "Cruas : le réacteur n° 4 a repris après cinq mois d'arrêt",
-   "extrait": "",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLWxrYmw3ZmE5dWE5U2pmazA1TnlMMU0yU2hSUnVpZlFLSW1vOEpSRUFuNnpNdnZmamVvdjFUQ25qbDJiSldxZm15X0lRRVo4SUVaWGUwM3hoTUxUSGxFX25IRnNlSWs5VnhXRThnMDFaWmJlYm1vWTVhRjR1WVhuaUpZaEZqRHVob200N2RkR1FiejFnN0MtNVdpRnVmbXl0Z0dGMDNBTGZQSndWbVE?oc=5",
-   "source": "Presse Agence",
-   "langue": "fr",
-   "date": "2026-12-31T09:00:00+00:00",
-   "regions": [
-    "france"
-   ],
-   "theme": "Filière et politique",
-   "ajout": "2026-12-31T10:34:03+00:00"
-  },
-  {
    "id": "1653ab1d3a2c",
    "titre": "[Quand le nucléaire repousse les limites] Le projet qui souhaite rendre visible la radioactivité",
    "extrait": "",
@@ -55,20 +55,6 @@
     "france"
    ],
    "theme": "Filière et politique",
-   "ajout": "2026-12-31T10:34:03+00:00"
-  },
-  {
-   "id": "2f5608af7bc2",
-   "titre": "Gravelines : un incident nucléaire reclassé au niveau 1",
-   "extrait": "",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOanFxYjVyTnlXejFHQ2g4di02M0hKLUdMZmFRM012b21tdTN0VFgzUU0tdWxQeDByMHdmaWk5c19TT21ySkVmWFRvNkg4Yk1ZbFRsRHJHU2FxVzBhemxoRFRRVzhrc3hpdC1SWUN6eU9oclBMNF9MLTRLX09seUdtQ2tFQko1SE0xQ3oyTjg0LTJHSFI4RU1Pa1Z6WDEtXzdndUQ5Q3k5bmtGaHJkWFZxZ2JJRkRqRTg?oc=5",
-   "source": "Presse Agence",
-   "langue": "fr",
-   "date": "2026-12-31T06:00:00+00:00",
-   "regions": [
-    "france"
-   ],
-   "theme": "Sûreté",
    "ajout": "2026-12-31T10:34:03+00:00"
   },
   {
@@ -98,6 +84,20 @@
    ],
    "theme": "Petits réacteurs",
    "ajout": "2026-12-31T22:39:34+00:00"
+  },
+  {
+   "id": "2f5608af7bc2",
+   "titre": "Gravelines : un incident nucléaire reclassé au niveau 1",
+   "extrait": "",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOanFxYjVyTnlXejFHQ2g4di02M0hKLUdMZmFRM012b21tdTN0VFgzUU0tdWxQeDByMHdmaWk5c19TT21ySkVmWFRvNkg4Yk1ZbFRsRHJHU2FxVzBhemxoRFRRVzhrc3hpdC1SWUN6eU9oclBMNF9MLTRLX09seUdtQ2tFQko1SE0xQ3oyTjg0LTJHSFI4RU1Pa1Z6WDEtXzdndUQ5Q3k5bmtGaHJkWFZxZ2JJRkRqRTg?oc=5",
+   "source": "Presse Agence",
+   "langue": "fr",
+   "date": "2026-12-31T00:00:00+00:00",
+   "regions": [
+    "france"
+   ],
+   "theme": "Sûreté",
+   "ajout": "2026-12-31T10:34:03+00:00"
   },
   {
    "id": "72dd76969d0f",
@@ -162,7 +162,7 @@
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS3FhbVEtZkN1YUZ4eXFuck5GcmtaQjBaWkdta05pYnBnWmFOTVU3LVU5QkZrd3N6UHVQd0FPak9qUXhYNmxaMG1IeWM3eWFwUE51cnQ2MWtiY2FwVnptU2lHOXdFS0wtelRMbUZNTkwtOUxIeWtpQ2ZJTGJZbERSVDVlbmtqbGFCclNjcGtKbllqTXUyVmJEU2w2WQ?oc=5",
    "source": "L'Alsace",
    "langue": "fr",
-   "date": "2026-12-30T18:04:31+00:00",
+   "date": "2026-12-30T18:03:00+00:00",
    "regions": [
     "france"
    ],
@@ -563,6 +563,20 @@
    "ajout": "2026-12-31T10:34:03+00:00"
   },
   {
+   "id": "0632ca6efba1",
+   "titre": "Nucléaire et Énergies: le Débat Public s’ouvre en France",
+   "extrait": "",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZGVmMkMyOVFXTWpXcEdQVnd0enU3YmdqQW9aMk8xSXBMOXhrOHNJbkVMVGQyelBfZGlybFVRZlNyX3RrMGl1d2haSVlkTlRKRTNaUnM5XzN5bUtKWFNXUnFvcW00bVF4bk9SZFJIeUl3ZFpGMWRSRldsX0dOV1hHRXEzbEdMR1U?oc=5",
+   "source": "energynews.pro",
+   "langue": "fr",
+   "date": "2026-12-28T17:34:02+00:00",
+   "regions": [
+    "france"
+   ],
+   "theme": "Filière et politique",
+   "ajout": "2027-01-01T13:44:59+00:00"
+  },
+  {
    "id": "760a416e15ab",
    "titre": "La campagne en vue de la votation sur le nucléaire s’annonce particulièrement coûteuse",
    "extrait": "",
@@ -653,7 +667,7 @@
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQXhCS3FINC1VOHlSdS1BTWlEdnF3LUFNaDREV2VzbDRBZHJtWE9SeWZnWmFkR1dMTVd2RjlPZWJTcUZ1XzlBN2RiUExjMlhCMWdmRGtsSUIxSWZlWUlFSHA4ajAyUk5pRDUxVHZsMHRieWxlNDZ4MW5MWEdJN1puX0NpNlRvbFFxeW5jem5VNzFmYUtLbm8w?oc=5",
    "source": "Techno-Science",
    "langue": "fr",
-   "date": "2026-12-25T20:00:00+00:00",
+   "date": "2026-12-26T05:00:00+00:00",
    "regions": [
     "france"
    ],
@@ -2654,34 +2668,6 @@
     "monde"
    ],
    "theme": "Fusion",
-   "ajout": "2026-12-31T10:34:03+00:00"
-  },
-  {
-   "id": "c83349c47c18",
-   "titre": "Les scénarios de RTE prévoient un boom de la consommation d’électricité en France et confortent la relance du nucléaire",
-   "extrait": "Le gestionnaire du réseau national de transport d’électricité a élaboré cinq scénarios de production à l’horizon 2050, dont trois impliquent d’ambitieux programmes de construction de réacteurs EPR2.",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/02/electricite-les-scenarios-de-rte-prevoient-un-boom-de-la-consommation-et-confortent-la-relance-du-nucleaire_6817521_3234.html",
-   "source": "Le Monde",
-   "langue": "fr",
-   "date": "2026-12-02T10:00:10+00:00",
-   "regions": [
-    "france"
-   ],
-   "theme": "Nouveaux réacteurs",
-   "ajout": "2026-12-31T10:34:03+00:00"
-  },
-  {
-   "id": "6832cdf813ec",
-   "titre": "Qu’est-ce que la corrosion sous contrainte ?",
-   "extrait": "",
-   "lien": "https://www.sfen.org/vos-questions/quest-ce-que-la-corrosion-sous-contrainte/",
-   "source": "SFEN",
-   "langue": "fr",
-   "date": "2026-12-02T08:46:34+00:00",
-   "regions": [
-    "france"
-   ],
-   "theme": "Sûreté",
    "ajout": "2026-12-31T10:34:03+00:00"
   }
  ]
