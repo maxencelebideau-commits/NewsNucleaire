@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-02T12:21:37+00:00",
+ "maj": "2027-01-02T17:25:39+00:00",
  "articles": [
   {
    "id": "acd6e215107b",
@@ -43,6 +43,20 @@
    ],
    "theme": "Déchets et démantèlement",
    "ajout": "2027-01-02T12:21:37+00:00"
+  },
+  {
+   "id": "9c297b10b082",
+   "titre": "Orano Tricastin : Monsieur Bidouille dévoile l'enrichissement d'uranium",
+   "extrait": "",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjh3clNXVmVZYkJPYndxMG9mdVk1end6Y1VIeGVmNjRQd1lweS1qU0w1Zkp3Sk96QUFPNldXR1VPYU9aTVNxRlJnajJtaTFHV2I0R21GRUxQTFZNc2tfY3cwdk5YWjhjRS1BdllhdHBnZ2xYY0JFRS12YkczTzFnZXNuQy1ScnhEckdMc3Z0M1Y2V0VyYjRUQzh5TFAwdGZySlJ4MEk1czBlSWhOTldWR3RB?oc=5",
+   "source": "Presse Agence",
+   "langue": "fr",
+   "date": "2027-01-02T00:00:00+00:00",
+   "regions": [
+    "france"
+   ],
+   "theme": "Combustible",
+   "ajout": "2027-01-02T17:25:39+00:00"
   },
   {
    "id": "e5449dfb9c56",
